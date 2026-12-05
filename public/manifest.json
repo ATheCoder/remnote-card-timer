@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "athecoder-card-timer",
+  "name": "Card Timer",
+  "author": "athecoder",
+  "repoUrl": "https://github.com/athecoder/remnote-card-timer",
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 0
+  },
+  "enableOnMobile": false,
+  "unlisted": true,
+  "description": "A countdown for every flashcard in the queue. When time runs out it can warn you, reveal the answer, or reveal it and rate the card Forgot.",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "Read"
+    }
+  ]
+}
